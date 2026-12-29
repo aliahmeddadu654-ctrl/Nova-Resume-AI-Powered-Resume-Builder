@@ -1,0 +1,20 @@
+{
+  "name": "nova-resume",
+  "version": "0.9.2",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "server": "node server/index.js",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "express": "^4.19.2",
+    "mongoose": "^8.4.0",
+    "nova-core": "file:./packages/nova-core"
+  },
+  "devDependencies": {
+    "vite": "^5.3.1"
+  }
+}

@@ -1,0 +1,6 @@
+.page { width: 210mm; min-height: 297mm; padding: 18mm; background: #fff; color: #1a1a1a; }
+.header { border-bottom: 3px solid #9a3412; margin-bottom: 14px; }
+.header h1 { color: #9a3412; font-size: 28px; margin: 0; }
+.row { margin-bottom: 10px; line-height: 1.45; }
+.row em { float: right; color: #666; font-size: 12px; }
+@media print { .page { padding: 12mm; } }

@@ -1,0 +1,5 @@
+body { margin: 0; font-family: system-ui, sans-serif; background: #eef1f6; }
+.workspace { display: grid; grid-template-columns: 1fr 1.2fr; gap: 24px; padding: 24px; }
+.navbar { display: flex; flex-wrap: wrap; gap: 8px; padding: 12px 24px; background: #14213d; color: #fff; }
+.card { background: #fff; padding: 16px; margin-bottom: 12px; border-radius: 8px; }
+@media (max-width: 800px) { .workspace { grid-template-columns: 1fr; } }
